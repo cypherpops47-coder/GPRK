@@ -1,0 +1,6 @@
+// Configurable TypeScript settings for Expo.
+{
+  "compilerOptions": {
+    "strict": true
+  }
+}
